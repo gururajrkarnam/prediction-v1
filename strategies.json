@@ -1,0 +1,24 @@
+{
+  "Sample Analyzer": [
+    {
+      "left": "RSI",
+      "op": "<",
+      "right_type": "number",
+      "right": 30.0
+    },
+    {
+      "left": "Close",
+      "op": ">",
+      "right_type": "indicator",
+      "right": "SMA200"
+    }
+  ],
+  "dilip": [
+    {
+      "left": "MACD",
+      "op": ">=",
+      "right_type": "indicator",
+      "right": "MACD"
+    }
+  ]
+}
